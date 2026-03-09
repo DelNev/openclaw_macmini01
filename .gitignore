@@ -1,0 +1,59 @@
+# ===== OS =====
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+
+# ===== IDE / Editor =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===== Environment =====
+.env
+.env.*
+!.env.example
+*.local
+
+# ===== Node.js =====
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+dist/
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+.output/
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# ===== Logs =====
+logs/
+*.log
+
+# ===== Secrets / Keys =====
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# ===== OpenClaw 特定 =====
+memory/.archive/
+*.sqlite
